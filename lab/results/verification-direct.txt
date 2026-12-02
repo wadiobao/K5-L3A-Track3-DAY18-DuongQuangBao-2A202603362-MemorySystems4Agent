@@ -1,0 +1,10 @@
+Autograder suite direct execution: 27/27 parametrized cases passed.
+Student test PASSED: test_bonus_b1_confidence_threshold_filtering
+Student test PASSED: test_bonus_b2_controlled_memory_decay
+Student test PASSED: test_bonus_b3_live_routing_with_stub_provider
+Student test PASSED: test_compact_reduces_prompt_load_on_long_thread
+Student test PASSED: test_compact_trigger
+Student test PASSED: test_cross_session_recall
+Student test PASSED: test_out_of_dataset_nfd_unicode_and_user_isolation
+Student test PASSED: test_user_markdown_read_write_edit
+Student suite direct execution: 8/8 tests passed.

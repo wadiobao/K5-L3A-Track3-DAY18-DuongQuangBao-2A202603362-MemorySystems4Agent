@@ -1,0 +1,14 @@
+Benchmark Mode: OFFLINE (deterministic)
+
+=== Standard Benchmark (10 conversations, 101 turns, 14 recall questions) ===
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                3078 |                     13661 |                      0 |                1.2 |                       0 |             0 |
+| Advanced |                3443 |                     37401 |                      1 |                5   |                     970 |             0 |
+
+=== Long-Context Stress Benchmark (1 conversation, 16 turns, 3 recall questions) ===
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2742 |                     22335 |                      0 |                1.2 |                       0 |             0 |
+| Advanced |                3130 |                     10662 |                      1 |                5   |                     638 |            17 |
+
